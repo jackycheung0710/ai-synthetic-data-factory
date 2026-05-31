@@ -1,0 +1,16 @@
+count: 1000
+fields:
+  - name: user_id
+    type: text
+    category: name
+  - name: age
+    type: number
+    mean: 35
+    std: 10
+  - name: register_date
+    type: date
+  - name: ai_prompt
+    type: prompt
+  - name: user_action
+    type: text
+    category: behavior
